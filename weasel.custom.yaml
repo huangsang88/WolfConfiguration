@@ -1,0 +1,38 @@
+customization: 
+  distribution_code_name: Weasel
+  distribution_version: 0.16.3
+  generator: "Weasel: :UIStyleSettings"
+  modified_time: "Fri Apr 11 10: 36:25 2025"
+  rime_version: 1.11.2
+patch: 
+  "style/color_scheme": lost_temple
+  "style/font_face": "LXGW WenKai"
+  "style/font_point": 14
+  "style/horizontal": false
+  "style/display_tray_icon": false
+  "style/inline_preedit": true
+  "style/fullscreen": false
+  "preset_color_schemes/nord": 
+    name: 远山／Nord
+    author: Mirtle
+    back_color: 0xECEFF4
+    border_color: 0xECEFF4
+    text_color: 0x2E3440
+    hilited_text_color: 0x000000
+    hilited_back_color: 0xEBCB8B
+    hilited_candidate_back_color: 0x8FBCBB
+    hilited_candidate_text_color: 0x2E3440
+    candidate_text_color: 0x2E3440
+    comment_text_color: 0xD08770
+  "preset_color_schemes/purity_of_form_custom": 
+    name: 純粹的形式／Purity of Form Custom
+    author: 雨過之後、佛振
+    back_color: 0x545554
+    border_color: 0x545554
+    text_color: 0x808080
+    hilited_text_color: 0xEEEEEE
+    hilited_back_color: 0x000000
+    hilited_candidate_back_color: 0xE3E3E3
+    hilited_candidate_text_color: 0x000000
+    candidate_text_color: 0xEEEEEE
+    comment_text_color: 0x808080
