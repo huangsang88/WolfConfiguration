@@ -1,8 +1,8 @@
 __build_info:
-  rime_version: 1.11.2
+  rime_version: 1.13.1
   timestamps:
-    weasel: 1744340950
-    weasel.custom: 1744387671
+    weasel: 1765808370
+    weasel.custom: 1765808370
 app_options:
   firefox.exe:
     inline_preedit: true

@@ -1,11 +1,11 @@
 var:
-  last_build_time: 1761057435
+  last_build_time: 1774760806
   option:
     simplification: true
   previously_selected_schema: double_pinyin_flypy
   schema_access_time:
-    double_pinyin_flypy: 1746631585
+    double_pinyin_flypy: 1765950296
     melt_eng: 1746613834
-    radical_pinyin: 1746631570
+    radical_pinyin: 1765950226
     rime_ice: 1746631561
     t9: 1746611131

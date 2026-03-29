@@ -1,10 +1,10 @@
 __build_info:
-  rime_version: 1.11.2
+  rime_version: 1.13.1
   timestamps:
-    default: 1744339866
-    default.custom: 1746613982
+    default: 1765808370
+    default.custom: 1765808370
     radical_pinyin.custom: 0
-    radical_pinyin.schema: 1744339866
+    radical_pinyin.schema: 1765808370
 algebra_abc:
   - "xform/^zh/<a>/"
   - "xform/^ch/<e>/"

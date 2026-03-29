@@ -1,11 +1,11 @@
 __build_info:
-  rime_version: 1.11.2
+  rime_version: 1.13.1
   timestamps:
-    default: 1744339866
-    default.custom: 1746613982
+    default: 1765808370
+    default.custom: 1765808370
     rime_ice.custom: 0
-    rime_ice.schema: 1744339866
-    symbols_v: 1744339866
+    rime_ice.schema: 1765808370
+    symbols_v: 1765808370
     symbols_v.custom: 0
 cn_en:
   comment_format:

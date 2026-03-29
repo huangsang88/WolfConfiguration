@@ -1,11 +1,11 @@
 __build_info:
-  rime_version: 1.11.2
+  rime_version: 1.13.1
   timestamps:
-    default: 1744339866
-    default.custom: 1746613982
+    default: 1765808370
+    default.custom: 1765808370
     double_pinyin_flypy.custom: 0
-    double_pinyin_flypy.schema: 1744339866
-    symbols_caps_v: 1744339866
+    double_pinyin_flypy.schema: 1765808370
+    symbols_caps_v: 1765808370
     symbols_caps_v.custom: 0
 cn_en:
   comment_format:
